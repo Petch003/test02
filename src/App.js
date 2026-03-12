@@ -31,7 +31,7 @@ const App = () => {
   ];
 
   const extensions = [
-    { name: 'Thai Language Pack', desc: 'เปลี่ยนเมนูเป็นภาษาไทย', icon: <Globe className="text-blue-500" /> },
+    { name: 'Thai Language Pack', desc: 'เปลี่ยนเมนูเป็นภาษาไทยยยยยยจ้าพี่', icon: <Globe className="text-blue-500" /> },
     { name: 'Live Server', desc: 'ดูตัวอย่างหน้าเว็บแบบ Real-time', icon: <Zap className="text-yellow-500" /> },
     { name: 'Prettier', desc: 'จัด Format โค้ดให้สวยงามอัตโนมัติ', icon: <Layout className="text-emerald-500" /> },
     { name: 'GitHub Copilot', desc: 'ผู้ช่วยเขียนโค้ดด้วย AI', icon: <Cpu className="text-purple-500" /> },
@@ -44,7 +44,7 @@ const App = () => {
         <div className="inline-flex items-center justify-center p-3 bg-blue-600 rounded-2xl mb-4 shadow-lg shadow-blue-200">
           <Monitor className="text-white w-10 h-10" />
         </div>
-        <h1 className="text-4xl font-bold text-slate-900 mb-2">คู่มือการใช้งาน VS Code เบื้องต้น</h1>
+        <h1 className="text-4xl font-bold text-slate-900 mb-2">คู่มือการใช้งาน VS Code เบื้องต้นแรก</h1>
         <p className="text-lg text-slate-600">เครื่องมือเขียนโค้ดที่ทรงพลังและได้รับความนิยมสูงสุดในโลก</p>
       </header>
 
